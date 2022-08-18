@@ -1,11 +1,11 @@
 1)
 La programación orientada a objetos, es un paradigma de programación 
 que viene a innovar la forma de obtener resultados. 
-● Los objetos manipulan los datos de entrada para la obtención de datos de 
+Los objetos manipulan los datos de entrada para la obtención de datos de 
 salida específicos, donde cada objeto ofrece una funcionalidad especial.
-● Muchos de los objetos pre-diseñados de los lenguajes de programación 
+ Muchos de los objetos pre-diseñados de los lenguajes de programación 
 actuales permiten la agrupación en bibliotecas o librerías
-● Muchos de estos lenguajes permiten a los desarrolladores la creación de 
+ Muchos de estos lenguajes permiten a los desarrolladores la creación de 
 sus propias bibliotecas.
 ● Está basada en varias técnicas, incluyendo herencia, cohesión, 
 abstracción, polimorfismo, acoplamiento y encapsulamiento.
