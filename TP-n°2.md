@@ -1,0 +1,9 @@
+1.¿Qué es la programación orientada a objetos?
+La programación orientada a objetos, es un paradigma de programación que viene a innovar la forma de obtener resultados, los objetos manipulan los datos de entrada para la obtención de datos de salida específicos, donde cada objeto ofrece una funcionalidad especial.Muchos de los objetos pre-diseñados de los lenguajes de programación actuales permiten la agrupación en bibliotecas o librerías, muchos de estos lenguajes permiten a los desarrolladores la creación de sus propias bibliotecas.
+
+2.¿Cuáles son los pilares de la programación orientada a objetos?
+En java existen 4 pilares básicos para la programación orientada a Objetos, de entre los cuales encontramos:
+Abstracción: La abstracción es la capacidad de obtener y aislar toda la información y cualidades de un objeto que no nos parezcan relevantes, para poder encapsularlos. Para ello separamos "mentalmente" los objetos y nos centramos en su comportamiento fundamental.
+Encapsulamiento: es la forma en la que podemos definir como se visualiza la información o como será oculta, esto para la seguridad de la misma, un atributo principalmente aparece como un campo público, pero podemos volverlo Privado o en su defecto para otras cosas dejarlo protegido.
+Herencia: es una manera de reutilizar código, pero se define como la capacidad que tiene una clase padre de  heredad sus atributos  y métodos a una clase hija, y aunque hereda los atributos la clase hija tiene atributos propios. En java no existe la multi-herencia por lo cual se hace un proceso de interfaces que se asimila a loa que es una herencia múltiple sin embargo no es lo mismo.
+Polimorfismo: Se refiere a la posibilidad de definir clases diferentes que tienen métodos o atributos denominados de forma idéntica pero se comportan diferente
